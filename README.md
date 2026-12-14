@@ -13,6 +13,8 @@
 | [CTUninstall.ps1](/CTUninstall.ps1)                           | Uninstall Sonicwall Connect Tunnel and remove extras left behind                        |
 | [DNSDupCheck.ps1](/DNSDupCheck.ps1)                           | Checks for duplicate DNS records that could lead to conflicts                           |
 | [DomainLookup.ps1](/DomainLookup.ps1)                         | Lookup every TLD for a specified domain name                                            |
+| [Entra-Department-Groups.ps1](/Entra-Department-Groups.ps1)   | Create dynamic groups based on users department in Entra                                |
+| [Entra-RBAC-Groups.ps1](/Entra-RBAC-Groups.ps1)               | Create dynamic groups based on users job title in Entra                                 |
 | [FindDisabledComputers.ps1](/FindDisabledComputers.ps1)       | Find all disabled computers in domain                                                   |
 | [FindOldADLogin.ps1](/FindOldADLogin.ps1)                     | Find accounts that haven't logged into AD in X amount of days                           |
 | [GetAllWMIInfo.ps1](/GetAllWMIInfo.ps1)                       | List all WMI classes (WIP?)                                                             |

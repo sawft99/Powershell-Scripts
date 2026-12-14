@@ -117,9 +117,13 @@ Update-MgUser -UserId $User.Id -PasswordProfile @{
 Write-Output 'Removing and resetting MFA...'
 Import-Module Microsoft.Graph.Identity.SignIns
 Revoke-MgUserSignInSession -UserId $User.Id | Out-Null
-#Can't delete default method so this may error out
+#Can't delete default method so this will likely error out
 Get-MgUserAuthenticationMicrosoftAuthenticatorMethod -UserId $User.Id | ForEach-Object {
-   Remove-MgUserAuthenticationMicrosoftAuthenticatorMethod -UserId $User.Id -MicrosoftAuthenticatorAuthenticationMethodId $_.Id
+    Remove-MgUserAuthenticationMicrosoftAuthenticatorMethod -UserId $User.Id -MicrosoftAuthenticatorAuthenticationMethodId $_.Id -ErrorVariable MFARemoval -ErrorAction SilentlyContinue
+    if ($null -ne $MFARemoval) {
+        Write-Host -ForegroundColor Red 'Error removing MFA/Auth method from account, do so manually from Entra portal'
+    }
+    Remove-Variable MFARemoval
 }
 
 #Disable user

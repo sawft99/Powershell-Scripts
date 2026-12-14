@@ -8,7 +8,7 @@ $UnderscoreInsteadOfSpace = $true
 #If excluding promotions you may want to change the dynamic rule for these groups to "startwith" or something similar
 $ExcludePromotions = $true
 $Prefix = 'role-'
-#Pretend to run if set to $true. Allows you to see groups that would be created,skipped,etc
+#Pretend to run if set to $true. Allows you to see groups that would be created, skipped, etc.
 $DryRun = $true
 $JobTitleExclusions = @(
     'external',

@@ -26,7 +26,7 @@ $JobTitleExclusions = @(
 Clear-Host
 
 Write-Host '===========================
-Dynamic Role Group Creaiton
+Dynamic Role Group Creation
 ===========================
 '
 
